@@ -1,0 +1,51 @@
+{
+  "source": "https://ai.google.dev/gemini-api/docs/pricing",
+  "checked": "2026-12-31",
+  "cliff_date": "2027-01-01",
+  "currency": "USD",
+  "unit": "USD per 1M tokens (storage: USD per 1M tokens per hour)",
+  "default_model": "gemini-3.8-flash",
+  "alternatives": ["gemini-helium", "gemini-3.5-flash-lite"],
+  "models": {
+    "gemini-3.8-flash": {
+      "standard": {
+        "before": {"input": 0.75, "output": 3.75, "cached": 0.075, "storage": 0.50},
+        "after": {"input": 1.50, "output": 7.50, "cached": 0.15, "storage": 1.00}
+      },
+      "batch": {
+        "before": {"input": 0.375, "output": 1.875, "cached": 0.0375, "storage": 0.50},
+        "after": {"input": 0.75, "output": 3.75, "cached": 0.075, "storage": 1.00}
+      }
+    },
+    "gemini-3.6-flash": {
+      "standard": {
+        "before": {"input": 0.75, "output": 3.75, "cached": 0.075, "storage": 0.50},
+        "after": {"input": 1.50, "output": 7.50, "cached": 0.15, "storage": 1.00}
+      },
+      "batch": {
+        "before": {"input": 0.375, "output": 1.875, "cached": 0.0375, "storage": 0.50},
+        "after": {"input": 0.75, "output": 3.75, "cached": 0.075, "storage": 1.00}
+      }
+    },
+    "gemini-helium": {
+      "standard": {
+        "before": {"input": 1.50, "output": 7.50, "cached": 0.075},
+        "after": {"input": 1.50, "output": 7.50, "cached": 0.075}
+      },
+      "batch": {
+        "before": {"input": 0.75, "output": 3.75, "cached": 0.0375},
+        "after": {"input": 0.75, "output": 3.75, "cached": 0.0375}
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "standard": {
+        "before": {"input": 0.30, "output": 2.50, "cached": 0.03},
+        "after": {"input": 0.30, "output": 2.50, "cached": 0.03}
+      },
+      "batch": {
+        "before": {"input": 0.15, "output": 1.25, "cached": 0.015},
+        "after": {"input": 0.15, "output": 1.25, "cached": 0.015}
+      }
+    }
+  }
+}
